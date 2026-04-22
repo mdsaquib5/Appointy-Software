@@ -1,0 +1,35 @@
+/* -------------------------------------------------------------------------------------
+    BREAKPOINT REFERENCE:
+   - XXX-Large: 1600px - 1799px
+   - XX-Large: 1400px - 1599px
+   - X-Large: 1200px - 1399px
+   - Large Desktop: 992px - 1199px
+   - Medium (Tablet): 768px - 991px
+   - Small (Mobile Landscape): 576px - 767px
+   - Extra Small: 375px - 575px
+   - Tiny: < 375px
+------------------------------------------------------------------------------------- */
+
+/* XXX-Large (1600px - 1799px) */
+@media screen and (min-width: 1600px) and (max-width: 1799px) {}
+
+/* XX-Large (1400px - 1599px) */
+@media screen and (min-width: 1400px) and (max-width: 1599px) {}
+
+/* X-Large (1200px - 1399px) */
+@media screen and (min-width: 1200px) and (max-width: 1399px) {}
+
+/* Large Desktop (992px - 1199px) */
+@media screen and (min-width: 992px) and (max-width: 1199px) {}
+
+/* Medium (Tablet) (768px - 991px) */
+@media screen and (min-width: 768px) and (max-width: 991px) {}
+
+/* Small (Mobile Landscape) (576px - 767px) */
+@media screen and (min-width: 576px) and (max-width: 767px) {}
+
+/* Extra Small (375px - 575px) */
+@media screen and (min-width: 375px) and (max-width: 575px) {}
+
+/* Tiny (< 375px) */
+@media screen and (max-width: 374px) {}
